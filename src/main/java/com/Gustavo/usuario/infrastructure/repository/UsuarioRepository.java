@@ -1,6 +1,7 @@
 package com.Gustavo.usuario.infrastructure.repository;
 
-import com.Gustavo.aprendendospring.infrastruture.entity.Usuario;
+
+import com.Gustavo.usuario.infrastructure.entity.Usuario;
 import jakarta.transaction.Transactional;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
